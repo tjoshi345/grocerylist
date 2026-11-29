@@ -2,7 +2,7 @@ const itemButton = document.getElementById("item_button");
 const mainList = document.getElementById("main_list");
 const placeHolder = document.getElementById("placeholder");
 
-function addNextItem(){
+async function addNextItem(){
     if (placeHolder)
         placeHolder.remove()
 
@@ -53,6 +53,9 @@ function addNextItem(){
 
     mainList.appendChild(newItem);
 
+    const searchResults = await getProduct(textNode.textContent.trim());
+    console.log(searchResults);
+
 }
 
 function checkList(){
@@ -76,4 +79,12 @@ function editItem(item, label, boolean, inputBox){
         console.log(name);
     }
     
+}
+
+async function getProduct(productName){
+    const name = productName;
+    const response = await fetch(`/api/search?q=${name}`);
+
+    const jsonData = await response.json();
+    return jsonData;
 }

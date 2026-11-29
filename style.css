@@ -24,3 +24,8 @@
     opacity: 1;
     pointer-events: all;
 }
+
+#product_list {
+    list-style-type: none;
+    padding: 0;
+}
