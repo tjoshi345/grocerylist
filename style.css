@@ -1,0 +1,8 @@
+#main_list {
+    list-style-type: none;
+    padding: 0;
+}
+
+#main_list input[type="checkbox"] {
+    margin-right: 10px;
+}
