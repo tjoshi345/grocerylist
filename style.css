@@ -7,6 +7,10 @@
     margin-right: 10px;
 }
 
+#main_list label:has(input[type="checkbox"]:checked) { 
+    text-decoration: line-through;
+}
+
 #main_list label {
     margin-right: 10px;
 }
