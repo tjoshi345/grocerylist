@@ -6,3 +6,17 @@
 #main_list input[type="checkbox"] {
     margin-right: 10px;
 }
+
+#main_list label {
+    margin-right: 10px;
+}
+
+#main_list li button {
+    opacity: 0;
+    pointer-events: none;
+}
+
+#main_list li:hover button {
+    opacity: 1;
+    pointer-events: all;
+}
