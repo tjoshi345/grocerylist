@@ -11,8 +11,13 @@ function addNextItem(){
     const newItem = document.createElement("li");
     const itemType = document.createElement("input");
     const itemLabel = document.createElement("label");
+    const textNode = document.createTextNode(text.value);
 
     const removeButton = document.createElement("button");
+    const editButton = document.createElement("button");
+
+    let editText = true;
+
     removeButton.type = "button";
     removeButton.textContent = "Remove";
     removeButton.addEventListener("click", () => {
@@ -20,12 +25,31 @@ function addNextItem(){
         checkList();
     });
 
+    editButton.type = "button";
+    editButton.textContent = "Edit";
+    const tempInput = document.createElement("input");
+    tempInput.id = "temp_input";
+    editButton.addEventListener("click", () => {
+        if (editText)
+            editButton.textContent = "Enter";
+        else{
+            editButton.textContent = "Edit";
+            console.log("hello");
+        }
+        
+        editItem(newItem, textNode, editText, tempInput);
+        
+        editText = !editText;
+    });
+
     itemType.type = "checkbox";
     
     itemLabel.appendChild(itemType);
-    itemLabel.append(text.value);
+    itemLabel.append(textNode);
     newItem.appendChild(itemLabel);
+
     newItem.appendChild(removeButton);
+    newItem.appendChild(editButton);
 
     mainList.appendChild(newItem);
 
@@ -35,4 +59,21 @@ function checkList(){
     if (mainList.children.length == 0){
         mainList.appendChild(placeHolder)
     }
+}
+
+function editItem(item, label, boolean, inputBox){
+    if (boolean){
+        inputBox.value = label.textContent;
+        item.appendChild(inputBox);
+    }
+
+    else {
+        let name = inputBox.value;
+        label.textContent = name;
+        inputBox.value = name;
+        inputBox.remove();
+
+        console.log(name);
+    }
+    
 }
