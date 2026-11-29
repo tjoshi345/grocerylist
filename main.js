@@ -1,8 +1,8 @@
 const itemButton = document.getElementById("item_button");
 const mainList = document.getElementById("main_list");
+const placeHolder = document.getElementById("placeholder");
 
 function addNextItem(){
-    const placeHolder = document.getElementById("placeholder");
     if (placeHolder)
         placeHolder.remove()
 
@@ -17,6 +17,7 @@ function addNextItem(){
     removeButton.textContent = "Remove";
     removeButton.addEventListener("click", () => {
         newItem.remove();
+        checkList();
     });
 
     itemType.type = "checkbox";
@@ -28,4 +29,10 @@ function addNextItem(){
 
     mainList.appendChild(newItem);
 
+}
+
+function checkList(){
+    if (mainList.children.length == 0){
+        mainList.appendChild(placeHolder)
+    }
 }
