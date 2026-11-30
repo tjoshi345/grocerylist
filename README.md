@@ -41,6 +41,7 @@ running?
 ```bash
 git clone https://github.com/tjoshi345/grocerylist
 cd grocerylist
+npm install express cors dotenv
 ```
 
 ## Usage
@@ -50,7 +51,7 @@ How to actually run the thing, with examples.
 ```bash
 node server.js
 ```
-run [http://localhost:3000/grocery.html](http://localhost:3000/grocery.html)
+open this [http://localhost:3000/grocery.html](http://localhost:3000/grocery.html)
 
 ## Roadmap
 
