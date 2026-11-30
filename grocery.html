@@ -7,19 +7,27 @@
     <title>Grocery</title>
 </head>
 <body id="body">
+
+    <!--Website heading-->
     <h1>Grocery List Helper</h1>
 
+    <!--Main grocery list that it adds to-->
     <ul id="main_list">
+        <!--Placeholder item in list before anything is added-->
         <li id="placeholder">
             <label style="color: #b7b6c2"><input type="checkbox">Start adding to your list below...</label>
             </li>
     </ul>
 
+    <!--Text box to type in the next grocery item-->
     <input type="text" id="input_item" placeholder="Enter next item">
 
+    <!--Button to enter in the item-->
     <button type="button" id="item_button" onclick="addNextItem()">Enter</button>
 
+    <!--List for the items that will generate from the api-->
     <ul id="product_list">
+        <!--Placeholder item before anything loads in-->
         <li id="product_placeholder">
             <label style="color: #b7b6c2">Search results wil appear here...</label>
         </li>
