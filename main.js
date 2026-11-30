@@ -109,6 +109,7 @@ function fillProducts(products, listItem, label, removeButton, editButton){
         productPlaceHolder.remove()
 
     if (products.length > 0){
+        productList.replaceChildren();
         for (const item of products){
             const newItem = document.createElement("li");
             const addButton = document.createElement("button");
