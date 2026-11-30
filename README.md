@@ -16,8 +16,8 @@ Next year I'll be living in an apartment, so I want to make a grocery list that'
 
 ## Tech Stack
 
-- **Language:** Java / html / css / JavaScript
-- **Libraries:** none
+- **Language:** html / css / JavaScript
+- **Libraries/Packages:** Express, cors, dotenv
 - **External tools:** APIs
 
 ## MVP Scope
@@ -77,6 +77,10 @@ Delete
 - [ ] allow others to edit
 - [ ] summary of popular items bought, how money was spent, etc.
 - [ ] find alternatives for a better price
+
+## Project Video
+
+[video](https://drive.google.com/file/d/1OSi76AGwh8YLtDHptF_Rbe-74xold0SX/view?usp=sharing)
 
 ## Author
 
