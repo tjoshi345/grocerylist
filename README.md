@@ -27,6 +27,12 @@ Next year I'll be living in an apartment, so I want to make a grocery list that'
 
 [Eisenhower Matrix pdf](eisenhowermatrix.pdf)
 
+## Future Plans
+
+- Implement an api
+- Calculations with price
+- Make a better display
+
 ## Setup
 
 Step-by-step: how does someone who just cloned your repo get it
