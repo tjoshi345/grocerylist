@@ -25,10 +25,7 @@ Next year I'll be living in an apartment, so I want to make a grocery list that'
 
 ## Eisenhower Matrix
 
-| | Urgent | Not Urgent |
-| --- | --- | --- |
-| Important |Do <ul><li>add items</li><li>remove items</li><li>modify items</li><li>mark items</li></ul> | Schedule <ul><li>get item information through api</li><li>calculate total costs</li><li>make a nice display</li>calculate average costs per week</li><li>show most expensive items</li></ul> |
-| Not Important | Delegate <ul><li>show list with a calendar</li><li>organize list by category</li></ul> | Delete <ul><li>make shareable with other people</li><li>allow others to edit</li><li>summary of popular items bought, how money was spent, etc.</li><li>find alternatives for a better price</li></ul> |
+[Eisenhower Matrix pdf](eisenhowermatrix.pdf)
 
 ## Setup
 
