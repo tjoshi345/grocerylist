@@ -1,6 +1,6 @@
 # Grocery List Helper
 
-Tool that will help with grocery list organization by adding, removing, modifying, and updating items in the list.
+**Goal:** Create a tool that will help with grocery list organization by adding, removing, modifying, and updating items in the list.
 
 ## The Problem
 
@@ -20,6 +20,16 @@ Next year I'll be living in an apartment, so I want to make a grocery list that'
 - **Libraries:** none
 - **External tools:** APIs
 
+## MVP Scope
+- Have a usable list that will allow you to add, remove, and edit items in the grocery list. As well as track bought items.
+
+## Eisenhower Matrix
+
+| | Urgent | Not Urgent |
+| --- | --- | --- |
+| Important | Do <ul><li>add items</li><li>remove items</li><li>modify items</li><mark items</li></ul> | Schedule <ul><li>get item information through api</li><li>calculate total costs</li><li>make a nice display</li>calculate average costs per week</li><li>show most expensive items</li></ul> |
+| Not Important | Delegate <ul><li>show list with a calendar</li><li>organize list by category</li></ul> | Delete <ul><li>make shareable with other people</li><li>allow others to edit</li><li>summary of popular items bought, how money was spent, etc.</li><li>find alternatives for a better price</li></ul> |
+
 ## Setup
 
 Step-by-step: how does someone who just cloned your repo get it
@@ -35,8 +45,9 @@ cd grocerylist
 How to actually run the thing, with examples.
 
 ```bash
-node GroceryListHelper.js
+node server.js
 ```
+run [http://localhost:3000/grocery.html](http://localhost:3000/grocery.html)
 
 ## Roadmap
 
@@ -45,10 +56,9 @@ Do
 - [ ] remove items
 - [ ] modify items
 - [ ] mark items
-- [ ] save items for next list
 
 Schedule
-- [ ] get pricing information through api
+- [ ] get item information through api
 - [ ] calculate total costs
 - [ ] make a nice display
 - [ ] calculate average costs per week
