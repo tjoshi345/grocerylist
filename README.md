@@ -56,13 +56,13 @@ open this [http://localhost:3000/grocery.html](http://localhost:3000/grocery.htm
 ## Roadmap
 
 Do
-- [ ] add items
-- [ ] remove items
-- [ ] modify items
-- [ ] mark items
+- [x] add items
+- [x] remove items
+- [x] modify items
+- [x] mark items
 
 Schedule
-- [ ] get item information through api
+- [x] get item information through api
 - [ ] calculate total costs
 - [ ] make a nice display
 - [ ] calculate average costs per week

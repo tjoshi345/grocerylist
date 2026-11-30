@@ -125,7 +125,7 @@ async function getProduct(productName){
 }
 
 // function to create the list of products
-function fillProducts(products, listItem, label, removeButton, editButton){
+function fillProducts(products){
     // if the placeholder is there remove it
     if (productPlaceHolder)
         productPlaceHolder.remove()
@@ -147,8 +147,63 @@ function fillProducts(products, listItem, label, removeButton, editButton){
             addButton.addEventListener("click", () => {
                 if (placeHolder)
                     placeHolder.remove()
+
+                const newPItem = document.createElement("li");
+                const itemType = document.createElement("input");
+                const itemLabel = document.createElement("label");
+                const textNode = document.createTextNode(item["Product Name"]);
+
+                // make an edit and remove button
+                const removeButton = document.createElement("button");
+                const editButton = document.createElement("button");
+
+                // boolean to control the edit button switching from edit to enter
+                let editText = true;
+
+                // setting up the remove button, making it a button and actually removing once you click
+                removeButton.type = "button";
+                removeButton.textContent = "Remove";
+                removeButton.addEventListener("click", () => {
+                    newPItem.remove();
+                    checkList();
+                });
+
+                // setting up the edit button, making it a button and changing its text
+                editButton.type = "button";
+                editButton.textContent = "Edit";
+                const tempInput = document.createElement("input");
+                tempInput.id = "temp_input";
                 
-                // use the name of th product from the json
+                // call the method to edit the item in the list once clicked
+                editButton.addEventListener("click", () => {
+                    if (editText)
+                        editButton.textContent = "Enter";
+                    else{
+                        editButton.textContent = "Edit";
+                        console.log("hello");
+                    }
+                    
+                    editItem(newPItem, textNode, editText, tempInput);
+                    
+                    editText = !editText;
+                });
+
+                // making the new item for the list a checkbox and adding it to the label
+                itemType.type = "checkbox";
+                
+                itemLabel.appendChild(itemType);
+
+                itemLabel.append(textNode);
+
+                newPItem.appendChild(itemLabel);
+
+                newPItem.appendChild(removeButton);
+                newPItem.appendChild(editButton);
+
+                mainList.appendChild(newPItem);
+                
+                /*
+                // use the name of the product from the json
                 label.append(item["Product Name"]);
 
                 listItem.appendChild(label);
@@ -159,6 +214,7 @@ function fillProducts(products, listItem, label, removeButton, editButton){
 
                 // add it to the main list
                 mainList.appendChild(listItem);
+                */
             });
 
             newItem.textContent = item["Product Name"];
